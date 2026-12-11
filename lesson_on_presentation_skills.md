@@ -1,4 +1,4 @@
-# Presentation Skills for Trainers
+# ELIXIR-GOBLET TtT programme: Presentation Skills for Trainers
 
 *A lesson of the ELIXIR-GOBLET Train the Trainer programme*
 
