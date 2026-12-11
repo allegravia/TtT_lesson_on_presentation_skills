@@ -52,7 +52,7 @@ Times are given from the start of the session (0:00). Use this table as a quick 
 | **Block 1** | **Effective presentation delivery** | | | | |
 | 0:00–0:05 | **2. Welcome and learning outcomes** | All | Instructor presentation | Agenda, learning outcomes, ground rules for feedback, why we film | Lesson slides |
 | 0:05–0:50 | **3. Self-introductions in trios** | LO1, LO4, LO5 | Small groups of 3 | Each person presents (1 min), the trio watches the recording (3 min), then exchanges structured feedback (8 min); roles rotate | 4×4 feedback forms, smartphones, timer |
-| 0:50–1:00 | **4. Debrief: patterns and the "why"** | LO1, LO5 | Whole-group discussion | Reflections, common patterns, the reasons behind effective behaviours | Flip chart, slides, quick reference handout |
+| 0:50–1:00 | **4. Debrief: patterns and the "why"** | LO1, LO5 | Whole-group discussion | Reflections, common patterns, the reasons behind effective behaviours | Flip chart, slides, quick reference (link) |
 | 1:00–1:15 | *Break* | | | | |
 | **Block 2** | **Effective visual aids** | | | | |
 | 1:15–1:45 | **5. Video analysis: slide design** | LO3 | Video and discussion | Watch the slide design section of "Giving a Scientific Presentation: Hints and Tips", then discuss four principles | Video, note-taking template, good and poor slide examples |
@@ -81,7 +81,7 @@ Times are given from the start of the session (0:00). Use this table as a quick 
   - `handouts`: digital copies of all templates and forms.
 - [ ] **Decide how participants will consent to recording.** Videos are for the participant's own learning. State in the pre-session email who can see the videos, where they are stored and when they will be deleted, and follow your institution's data protection rules.
 - [ ] **Watch the slide design video** ["Giving a Scientific Presentation: Hints and Tips"](https://www.youtube.com/watch?v=gF3FWu56dc8) in full. The section used in class runs from **17:08 to the end** (about 10 minutes): text on slides, colours and effects, graphics, focusing on the important information, making your own figures and presenting data. Note any points you disagree with so that you can raise them in the discussion.
-- [ ] **Prepare the lesson slides** from `materials/slides/` and add your name, the date and the links to the shared folder.
+- [ ] **Prepare the lesson slides** (`materials/slides/lesson_slides.pptx`) and add your name, the date and the links to the shared folder.
 - [ ] **Prepare examples of good and poor slides** for Activity 5. Two or three pairs (before and after) are enough. If possible, use slides from your own field.
 
 ### At least five days before
@@ -100,14 +100,13 @@ Times are given from the start of the session (0:00). Use this table as a quick 
 
 | Document | File | Copies |
 |----------|------|--------|
-| 4×4 feedback form | `materials/feedback_form_4x4.md` | 3 × *N* |
-| Quick reference: effective presenter behaviours | `materials/quick_reference_presenter_behaviours.md` | *N* |
-| Slide design note-taking template | `materials/slide_design_note_taking_template.md` | *N* |
-| Slide design checklist | `materials/slide_design_checklist.md` | *N* |
-| 3-minute presentation planning template | `materials/planning_template_3_minute_presentation.md` | *N* |
-| Presentation feedback form | `materials/presentation_feedback_form.md` | *N* × (*N* − 1) if everyone presents in one room; otherwise *N* × (room size − 1) |
-| Personal development plan | `materials/personal_development_plan.md` | *N* |
-| Session outline and learning outcomes (participant handout) | `materials/session_outline_handout.md` | *N* |
+| 4×4 feedback form | `materials/feedback_form_4x4.docx` | 3 × *N* |
+| Slide design note-taking template | `materials/slide_design_note_taking_template.docx` | *N* |
+| Slide design checklist | `materials/slide_design_checklist.docx` | *N* |
+| 3-minute presentation planning template | `materials/planning_template_3_minute_presentation.docx` | *N* |
+| Presentation feedback form | `materials/presentation_feedback_form.docx` | *N* × (*N* − 1) if everyone presents in one room; otherwise *N* × (room size − 1) |
+| Personal development plan | `materials/personal_development_plan.docx` | *N* |
+| Session outline and learning outcomes (participant handout) | `materials/session_outline_handout.docx` | *N* |
 
 > **Tip:** the presentation feedback form is the largest print job. To save paper, print it two to a page, or turn it into an online form that participants fill in on their laptops or phones.
 
@@ -239,7 +238,7 @@ For each category, note one **strength** (✓) and one **growth opportunity** (�
 
 4. **Close the block** with the key messages: awareness is the first step; small adjustments make a big difference; authenticity matters more than perfection.
 
-**Materials:** flip chart or whiteboard; "why" slide; quick reference handout on effective presenter behaviours (hand it out at the end of the block).
+**Materials:** flip chart or whiteboard; "why" slide; quick reference on effective presenter behaviours (share the link at the end of the block, for example by email or in the chat).
 
 > **Note on timing:** this debrief is short. If the discussion is lively, finish it after the break and take the time from the Activity 5 discussion.
 
@@ -400,7 +399,7 @@ With 5 minutes per presenter, one room can take **up to 9 or 10 presenters** in 
 **Within two days of the session**, send the follow-up email with:
 
 - the instructions below and a deadline;
-- the post-session reflection template (`materials/post_session_reflection.md`);
+- the post-session reflection template (`materials/post_session_reflection.docx`), using `materials/follow_up_email_template.md`;
 - the list of resources (see [References](#9-references)) and links to the videos used.
 
 **What participants do**
@@ -468,16 +467,17 @@ When you use parallel rooms, bring everyone back together for Activity 8 and ask
 |------|---------|--------|--------|
 | `materials/pre_session_email_template.md` | Preparation, Activity 1 | Email text | No |
 | `materials/guidelines_for_1_minute_presentation.md` | Activity 1 | Handout (digital) | No |
-| `materials/slides/` | Activities 2, 4, 5, 6 | Lesson slides | No |
-| `materials/session_outline_handout.md` | Activity 2 | Handout | Yes, 1 per participant |
-| `materials/feedback_form_4x4.md` | Activity 3 | Form | Yes, 3 per participant |
-| `materials/quick_reference_presenter_behaviours.md` | Activity 4 | Handout | Yes, 1 per participant |
-| `materials/slide_design_note_taking_template.md` | Activity 5 | Template | Yes, 1 per participant |
-| `materials/slide_design_checklist.md` | Activities 5, 6 | Reference card | Yes, 1 per participant |
-| `materials/planning_template_3_minute_presentation.md` | Activity 6 | Template | Yes, 1 per participant |
-| `materials/presentation_feedback_form.md` | Activity 7 | Form | Yes (see preparation) |
-| `materials/personal_development_plan.md` | Activity 8 | Template | Yes, 1 per participant |
-| `materials/post_session_reflection.md` | Activity 9 | Template | No |
+| `materials/slides/lesson_slides.pptx` | All blocks | Lesson slides, with speaker notes | No |
+| `materials/session_outline_handout.docx` | Activity 2 | Handout | Yes, 1 per participant |
+| `materials/feedback_form_4x4.docx` | Activity 3 | Form | Yes, 3 per participant |
+| `materials/quick_reference_presenter_behaviours.md` | Activity 4 | Reference (read online) | No, share the link |
+| `materials/slide_design_note_taking_template.docx` | Activity 5 | Template | Yes, 1 per participant |
+| `materials/slide_design_checklist.docx` | Activities 5, 6 | Reference card | Yes, 1 per participant |
+| `materials/planning_template_3_minute_presentation.docx` | Activity 6 | Template | Yes, 1 per participant |
+| `materials/presentation_feedback_form.docx` | Activity 7 | Form | Yes (see preparation) |
+| `materials/personal_development_plan.docx` | Activity 8 | Template | Yes, 1 per participant |
+| `materials/follow_up_email_template.md` | Activity 9 | Email text | No |
+| `materials/post_session_reflection.docx` | Activity 9 | Template | No |
 | `materials/example_presentations.md` | Activities 6, 7 (optional) | Links to model presentations | No |
 
 **Equipment:** projector, screen and speakers; presentation laptop; HDMI and USB-C adapters; visible timer; flip chart or whiteboard and markers; pens. Participants bring a laptop with presentation software and a smartphone for filming.
